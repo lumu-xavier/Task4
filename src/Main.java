@@ -13,7 +13,6 @@ public class Main {
 
         System.out.println("Putting in the bag: ");
         myBag.putInBag(book);
-        myBag.putInBag(Shirts);
 
         System.out.println("contents in the bag: ");
         myBag.showBag();
