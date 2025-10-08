@@ -12,7 +12,7 @@ public class Main {
         phone.display();
 
         System.out.println("Putting in the bag: ");
-        myBag.putInBag(book);
+        
         myBag.putInBag(Shirts);
 
         System.out.println("contents in the bag: ");
